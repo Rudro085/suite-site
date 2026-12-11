@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShellCat suite · ShellCat, Kite, NoteCat, GoldenApi and GroundHog</title>
+<meta name="description" content="Five calm, fast desktop tools for engineers: an SSH workspace, a diagram board, technical notes, an API client and a database client. Downloads for Windows.">
+<meta name="theme-color" content="#0f1216">
+<meta property="og:title" content="ShellCat suite">
+<meta property="og:description" content="An SSH workspace, a diagram board, technical notes, an API client and a database client that work on their own and better together.">
+<meta property="og:image" content="screenshots/shellcat-hero.webp">
+<link rel="icon" href="assets/icons/shellcat.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="ShellCat suite, top of page">
+      <span class="dots" aria-hidden="true"><i style="background:var(--shellcat)"></i><i style="background:var(--kite)"></i><i style="background:var(--notecat)"></i><i style="background:var(--goldenapi)"></i><i style="background:var(--groundhog)"></i></span>
+      ShellCat suite
+    </a>
+    <nav aria-label="Apps">
+      <a href="#shellcat">ShellCat</a><a href="#kite">Kite</a><a href="#notecat">NoteCat</a><a href="#goldenapi">GoldenApi</a><a href="#groundhog">GroundHog</a><a class="keep" href="#install">Install</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Desktop tools for engineers</div>
+      <h1>Five quiet tools.<br><em>One calm workflow.</em></h1>
+      <p class="lead">Connect to servers, sketch the system, write it down, test the API and look in the database. Each app is fast and works on its own; installed together, they hand work to each other.</p>
+      <div class="dock">
+        <a href="#shellcat" style="--a:var(--shellcat)"><img src="assets/icons/shellcat.svg" alt=""><b>ShellCat</b><small>SSH workspace</small></a>
+        <a href="#kite" style="--a:var(--kite)"><img src="assets/icons/kite.svg" alt=""><b>Kite</b><small>Diagrams</small></a>
+        <a href="#notecat" style="--a:var(--notecat)"><img src="assets/icons/notecat.svg" alt=""><b>NoteCat</b><small>Notes &amp; docs</small></a>
+        <a href="#goldenapi" style="--a:var(--goldenapi)"><img src="assets/icons/goldenapi.svg" alt=""><b>GoldenApi</b><small>API client</small></a>
+        <a href="#groundhog" style="--a:var(--groundhog)"><img src="assets/icons/groundhog.svg" alt=""><b>GroundHog</b><small>Database client</small></a>
+      </div>
+      <p class="note">For Windows 10 and 11 · Linux packages coming soon · your data stays on your computer</p>
+    </div>
+  </section>
+
+  <!-- ShellCat ------------------------------------------------------------>
+  <section class="app" id="shellcat" style="--a:var(--shellcat)">
+    <div class="wrap">
+      <div class="app-head">
+        <div>
+          <div class="app-title"><img src="assets/icons/shellcat.svg" alt=""><div><h2>ShellCat</h2><p>SSH WORKSPACE</p></div></div>
+          <p class="pitch">Terminals, files, monitoring, Git, tunnels and Teleport in one window. Connections and secrets live in an encrypted vault on your computer.</p>
+        </div>
+        <div class="downloads" data-app="shellcat"></div>
+      </div>
+      <div class="shots">
+        <div><div class="window"><img data-main src="screenshots/shellcat-hero.webp" alt="ShellCat with an SSH terminal and a tree of connections" width="1600" height="1000"></div><p class="caption"></p></div>
+        <div class="thumbs">
+          <button aria-pressed="true" data-src="screenshots/shellcat-hero.webp" data-caption="Tabs of SSH terminals, grouped connections and Teleport clusters."><img src="screenshots/shellcat-hero.webp" alt="" loading="lazy"></button>
+          <button data-src="screenshots/shellcat-git.webp" data-caption="Git on the server: status, history and diffs without leaving the session."><img src="screenshots/shellcat-git.webp" alt="" loading="lazy"></button>
+          <button data-src="screenshots/shellcat-monitor.webp" data-caption="Live monitor and automatic diagnosis of a server."><img src="screenshots/shellcat-monitor.webp" alt="" loading="lazy"></button>
+        </div>
+      </div>
+      <div class="features">
+        <div class="feature"><h3>Terminals that keep up</h3><p>GPU-rendered terminals, split views, autocomplete and a script palette for the commands you run every day.</p></div>
+        <div class="feature"><h3>Files, Git and tunnels</h3><p>Browse and edit remote files, copy server to server, review Git changes and open port forwards in a click.</p></div>
+        <div class="feature"><h3>Monitor and diagnose</h3><p>CPU, memory, disks and services at a glance, plus a diagnosis report you can send straight to NoteCat.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kite ---------------------------------------------------------------->
+  <section class="app" id="kite" style="--a:var(--kite)">
+    <div class="wrap">
+      <div class="app-head">
+        <div>
+          <div class="app-title"><img src="assets/icons/kite.svg" alt=""><div><h2>Kite</h2><p>DIAGRAM BOARD</p></div></div>
+          <p class="pitch">A keyboard-first board for architecture sketches and ER diagrams. Boxes, databases, queues, sticky notes and real brand icons, laid out with clean orthogonal lines.</p>
+        </div>
+        <div class="downloads" data-app="kite"></div>
+      </div>
+      <div class="shots">
+        <div><div class="window"><img data-main src="screenshots/kite-architecture.webp" alt="A Kite board with a service architecture" width="2560" height="1600"></div><p class="caption"></p></div>
+        <div class="thumbs">
+          <button aria-pressed="true" data-src="screenshots/kite-architecture.webp" data-caption="Architecture sketch: groups, labelled lines, brand icons and sticky notes."><img src="screenshots/kite-architecture.webp" alt="" loading="lazy"></button>
+          <button data-src="screenshots/kite-er.webp" data-caption="ER tables with keys and crow's-foot lines, ready to become SQL in GroundHog."><img src="screenshots/kite-er.webp" alt="" loading="lazy"></button>
+        </div>
+      </div>
+      <div class="features">
+        <div class="feature"><h3>Fast by keyboard</h3><p>Two-key shortcuts for every shape, jump-to-anything and a command palette. The mouse is optional.</p></div>
+        <div class="feature"><h3>Diagrams that live in docs</h3><p>Send a board to NoteCat as a picture you can edit again: saving in Kite updates the page.</p></div>
+        <div class="feature"><h3>From ER to SQL</h3><p>Send ER tables to GroundHog and get CREATE TABLE SQL for your database, foreign keys included.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NoteCat ------------------------------------------------------------->
+  <section class="app" id="notecat" style="--a:var(--notecat)">
+    <div class="wrap">
+      <div class="app-head">
+        <div>
+          <div class="app-title"><img src="assets/icons/notecat.svg" alt=""><div><h2>NoteCat</h2><p>NOTES &amp; TECHNICAL DOCS</p></div></div>
+          <p class="pitch">A quiet place for runbooks, design notes and documentation. Everything is offline, in plain files on your computer, and exports cleanly to PDF.</p>
+        </div>
+        <div class="downloads" data-app="notecat"></div>
+      </div>
+      <div class="shots">
+        <div><div class="window"><img data-main src="screenshots/notecat-welcome.webp" alt="A NoteCat page with headings, a callout and lists" width="2560" height="1600"></div><p class="caption"></p></div>
+        <div class="thumbs">
+          <button aria-pressed="true" data-src="screenshots/notecat-welcome.webp" data-caption="Pages nest in a tree; type / anywhere for headings, to-dos, tables, callouts and code."><img src="screenshots/notecat-welcome.webp" alt="" loading="lazy"></button>
+          <button data-src="screenshots/notecat-code.webp" data-caption="Code blocks highlighted for more than 40 languages, with one-click copy."><img src="screenshots/notecat-code.webp" alt="" loading="lazy"></button>
+        </div>
+      </div>
+      <div class="features">
+        <div class="feature"><h3>Write, don't fiddle</h3><p>Markdown shortcuts, slash commands and instant search across every page with <kbd>Ctrl</kbd> <kbd>K</kbd>.</p></div>
+        <div class="feature"><h3>The suite writes for you</h3><p>API docs from GoldenApi, diagrams from Kite, schema docs from GroundHog and runbooks from ShellCat.</p></div>
+        <div class="feature"><h3>Yours, offline</h3><p>Pages are files in your Documents folder. Export a page or a whole tree to PDF or Markdown.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GoldenApi ----------------------------------------------------------->
+  <section class="app" id="goldenapi" style="--a:var(--goldenapi)">
+    <div class="wrap">
+      <div class="app-head">
+        <div>
+          <div class="app-title"><img src="assets/icons/goldenapi.svg" alt=""><div><h2>GoldenApi</h2><p>API CLIENT</p></div></div>
+          <p class="pitch">A fast, Postman-compatible workspace for building, testing and automating APIs, without an account or a cloud.</p>
+        </div>
+        <div class="downloads" data-app="goldenapi"></div>
+      </div>
+      <div class="shots">
+        <div><div class="window"><img data-main src="screenshots/goldenapi-request.webp" alt="GoldenApi with a request and its JSON response" width="2560" height="1600"></div><p class="caption"></p></div>
+        <div class="thumbs">
+          <button aria-pressed="true" data-src="screenshots/goldenapi-request.webp" data-caption="Collections, environments with {{variables}} and a response viewer that copies JSON paths."><img src="screenshots/goldenapi-request.webp" alt="" loading="lazy"></button>
+          <button data-src="screenshots/goldenapi-tests.webp" data-caption="Pre-request and test scripts in the familiar pm.* style, with clear pass and fail results."><img src="screenshots/goldenapi-tests.webp" alt="" loading="lazy"></button>
+        </div>
+      </div>
+      <div class="features">
+        <div class="feature"><h3>Bring your collections</h3><p>Import Postman collections and environments, OpenAPI files or a cURL command and keep working.</p></div>
+        <div class="feature"><h3>Test and automate</h3><p>Scripts, a test runner for whole flows, code generation and a toolbox for JWT, Base64 and hashes.</p></div>
+        <div class="feature"><h3>Docs and tunnels</h3><p>Publish API docs to NoteCat. A ShellCat tunnel sets <code>baseUrl</code> in your active environment.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GroundHog ----------------------------------------------------------->
+  <section class="app" id="groundhog" style="--a:var(--groundhog)">
+    <div class="wrap">
+      <div class="app-head">
+        <div>
+          <div class="app-title"><img src="assets/icons/groundhog.svg" alt=""><div><h2>GroundHog</h2><p>DATABASE CLIENT</p></div></div>
+          <p class="pitch">PostgreSQL, MySQL, MariaDB and SQLite, with a workflow that needs little SQL: browse, edit, design and change structure, and always see the SQL before it runs.</p>
+        </div>
+        <div class="downloads" data-app="groundhog"></div>
+      </div>
+      <div class="shots">
+        <div><div class="window"><img data-main src="screenshots/groundhog-data.webp" alt="GroundHog with selected rows and a menu to copy them as SQL" width="2560" height="1600"></div><p class="caption"></p></div>
+        <div class="thumbs">
+          <button aria-pressed="true" data-src="screenshots/groundhog-data.webp" data-caption="Select rows and copy them as CSV, JSON or INSERT / UPDATE / DELETE SQL, without running anything."><img src="screenshots/groundhog-data.webp" alt="" loading="lazy"></button>
+          <button data-src="screenshots/groundhog-structure.webp" data-caption="Structure editor: columns, keys, foreign keys, indexes and checks, each change shown as SQL first."><img src="screenshots/groundhog-structure.webp" alt="" loading="lazy"></button>
+          <button data-src="screenshots/groundhog-query.webp" data-caption="SQL editor with a database picker, formatting, saved queries and results that stream in as you scroll."><img src="screenshots/groundhog-query.webp" alt="" loading="lazy"></button>
+        </div>
+      </div>
+      <div class="features">
+        <div class="feature"><h3>Edit with a safety net</h3><p>Changes are reviewed as SQL and saved in one transaction. Risky statements ask first; read-only connections stay read-only.</p></div>
+        <div class="feature"><h3>Design without typing DDL</h3><p>Table designer, column editor, foreign keys, checks and indexes, plus table sizes and server sessions.</p></div>
+        <div class="feature"><h3>Reach any server</h3><p>Built-in SSH tunnels and encrypted passwords. Open a database through a ShellCat server in one click.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Together ------------------------------------------------------------>
+  <section class="together" id="together">
+    <div class="wrap">
+      <div class="eyebrow">Better together</div>
+      <h2>Hand work from one app to the next.</h2>
+      <p>The apps find each other on your computer and pass work along. No account, no server: if an app isn't installed, the content goes to the clipboard instead.</p>
+      <div class="flows">
+        <div class="flow"><div class="pair"><img src="assets/icons/kite.svg" alt="Kite"><span>→</span><img src="assets/icons/notecat.svg" alt="NoteCat"></div><p><b>Diagrams into docs.</b> Edit again in Kite, and the page updates.</p></div>
+        <div class="flow"><div class="pair"><img src="assets/icons/goldenapi.svg" alt="GoldenApi"><span>→</span><img src="assets/icons/notecat.svg" alt="NoteCat"></div><p><b>API docs</b> from a collection, refreshed on every publish.</p></div>
+        <div class="flow"><div class="pair"><img src="assets/icons/shellcat.svg" alt="ShellCat"><span>⇄</span><img src="assets/icons/notecat.svg" alt="NoteCat"></div><p><b>Runbooks and reports</b> out; commands back into the terminal, never run for you.</p></div>
+        <div class="flow"><div class="pair"><img src="assets/icons/shellcat.svg" alt="ShellCat"><span>→</span><img src="assets/icons/goldenapi.svg" alt="GoldenApi"></div><p><b>Tunnels</b> set <code>baseUrl</code> in your active environment.</p></div>
+        <div class="flow"><div class="pair"><img src="assets/icons/kite.svg" alt="Kite"><span>→</span><img src="assets/icons/groundhog.svg" alt="GroundHog"></div><p><b>ER tables</b> become CREATE TABLE SQL for your database.</p></div>
+        <div class="flow"><div class="pair"><img src="assets/icons/groundhog.svg" alt="GroundHog"><span>→</span><img src="assets/icons/kite.svg" alt="Kite"></div><p><b>Schemas</b> drawn as ER diagrams; docs and rows go to NoteCat.</p></div>
+      </div>
+      <div class="principles">
+        <div><b>Local first</b><span>Your data stays on your computer, in files you own.</span></div>
+        <div><b>Secrets stay put</b><span>Passwords and keys are encrypted and never passed between apps.</span></div>
+        <div><b>Nothing runs by surprise</b><span>Commands and SQL from other apps arrive ready for you to run.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Install ------------------------------------------------------------->
+  <section class="install" id="install">
+    <div class="wrap">
+      <h2>Install</h2>
+      <div class="cols">
+        <div>
+          <h3>Windows 10 and 11</h3>
+          <ul>
+            <li>Run the installer and follow the steps. Each app installs on its own; pick the ones you need.</li>
+            <li>The installers are not code-signed yet, so Windows SmartScreen may warn you: choose <b>More info → Run anyway</b>.</li>
+            <li>The apps use Microsoft Edge WebView2, which Windows 10 and 11 already include.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Linux</h3>
+          <ul>
+            <li>Packages for Debian, Ubuntu and their derivatives are coming in a later release.</li>
+            <li>They will install with <code>sudo apt install ./file.deb</code>; the download buttons appear here when they are ready.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>ShellCat suite · made by <a href="https://github.com/Rudro085">Rudro085</a></span>
+    <span>·</span>
+    <a id="all-releases" href="https://github.com/Rudro085">All releases</a>
+  </div>
+</footer>
+
+<dialog class="zoom" aria-label="Screenshot"><img alt=""></dialog>
+
+<script>
+  // ---------------------------------------------------------------------------
+  // Downloads: the only place to edit. A file name of null hides that button.
+  // Links point at https://github.com/<repo>/releases/latest/download/<file>.
+  // ---------------------------------------------------------------------------
+  const SUITE_REPO = 'Rudro085/suite-site';
+  const APPS = {
+    shellcat:  { name: 'ShellCat',  version: '1.6.1', repo: 'Rudro085/shellcat-site', windows: 'ShellCat-go-amd64-installer.exe', linux: null },
+    kite:      { name: 'Kite',      version: '0.1.0', repo: SUITE_REPO, windows: 'Kite-amd64-installer.exe',      linux: null },
+    notecat:   { name: 'NoteCat',   version: '1.0.0', repo: SUITE_REPO, windows: 'NoteCat-amd64-installer.exe',   linux: null },
+    goldenapi: { name: 'GoldenApi', version: '1.0.0', repo: SUITE_REPO, windows: 'GoldenApi-amd64-installer.exe', linux: null },
+    groundhog: { name: 'GroundHog', version: '0.2.0', repo: SUITE_REPO, windows: 'GroundHog-amd64-installer.exe', linux: null },
+  };
+
+  const ICON = {
+    windows: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 13 7.5 1.1v-7H3v5.9Zm8.4 1.2L21 21v-8.4h-9.6v7.1Zm0-15.4v7.2H21V3l-9.6 1.3Z"/></svg>',
+    linux: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/></svg>',
+  };
+  const isLinux = /Linux/i.test(navigator.userAgent) && !/Android/i.test(navigator.userAgent);
+  const url = (a, file) => `https://github.com/${a.repo}/releases/latest/download/${file}`;
+
+  for (const box of document.querySelectorAll('.downloads[data-app]')) {
+    const a = APPS[box.dataset.app];
+    if (!a) continue;
+    const buttons = [];
+    if (a.windows) buttons.push({ kind: 'windows', label: 'Download for Windows', sub: '64-bit installer', file: a.windows });
+    if (a.linux) buttons.push({ kind: 'linux', label: 'Download for Linux', sub: '.deb package', file: a.linux });
+    if (isLinux) buttons.reverse(); // the visitor's system first
+    buttons.forEach((b, i) => {
+      const el = document.createElement('a');
+      el.className = 'btn' + (i === 0 ? ' primary' : '');
+      el.href = url(a, b.file);
+      el.innerHTML = `${ICON[b.kind]}<span>${b.label}</span><span class="sub">${b.sub}</span>`;
+      box.append(el);
+    });
+    const meta = document.createElement('div');
+    meta.className = 'dl-meta';
+    meta.innerHTML = `${a.name} ${a.version}${a.linux ? '' : ' · Linux package coming'} · <a href="https://github.com/${a.repo}/releases">release notes</a>`;
+    box.append(meta);
+  }
+  document.getElementById('all-releases').href = `https://github.com/${SUITE_REPO}/releases`;
+
+  // Screenshot switcher and zoom.
+  for (const shots of document.querySelectorAll('.shots')) {
+    const main = shots.querySelector('[data-main]');
+    const caption = shots.querySelector('.caption');
+    const thumbs = [...shots.querySelectorAll('.thumbs button')];
+    const show = (t) => {
+      thumbs.forEach((x) => x.setAttribute('aria-pressed', String(x === t)));
+      main.src = t.dataset.src;
+      caption.textContent = t.dataset.caption;
+    };
+    thumbs.forEach((t) => t.addEventListener('click', () => show(t)));
+    show(thumbs.find((t) => t.getAttribute('aria-pressed') === 'true') ?? thumbs[0]);
+  }
+  const zoom = document.querySelector('dialog.zoom');
+  document.querySelectorAll('[data-main]').forEach((img) => img.addEventListener('click', () => { zoom.querySelector('img').src = img.src; zoom.querySelector('img').alt = img.alt; zoom.showModal(); }));
+  zoom.addEventListener('click', () => zoom.close());
+</script>
+</body>
+</html>
