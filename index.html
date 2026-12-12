@@ -21,7 +21,7 @@
       ShellCat suite
     </a>
     <nav aria-label="Apps">
-      <a href="#shellcat">ShellCat</a><a href="#kite">Kite</a><a href="#notecat">NoteCat</a><a href="#goldenapi">GoldenApi</a><a href="#groundhog">GroundHog</a><a class="keep" href="#install">Install</a>
+      <a href="#shellcat">ShellCat</a><a href="#kite">Kite</a><a href="#notecat">NoteCat</a><a href="#goldenapi">GoldenApi</a><a href="#groundhog">GroundHog</a><a href="#vscode">VS Code</a><a class="keep" href="#install">Install</a>
     </nav>
   </div>
 </header>
@@ -188,6 +188,40 @@
         <div><b>Local first</b><span>Your data stays on your computer, in files you own.</span></div>
         <div><b>Secrets stay put</b><span>Passwords and keys are encrypted and never passed between apps.</span></div>
         <div><b>Nothing runs by surprise</b><span>Commands and SQL from other apps arrive ready for you to run.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VS Code ------------------------------------------------------------->
+  <section class="install vscode" id="vscode" style="--a:var(--shellcat)">
+    <div class="wrap">
+      <div class="vscode-head">
+        <img src="assets/icons/vscode-extension.png" alt="" width="56" height="56">
+        <div>
+          <h2>The suite in VS Code</h2>
+          <p>Open any ShellCat server in VS Code, and send your work from VS Code to the apps.</p>
+        </div>
+      </div>
+      <div class="cols">
+        <div>
+          <h3>ShellCat ⇄ VS Code</h3>
+          <ul>
+            <li>In ShellCat 2.0, choose <b>Open in VS Code</b> on any server: a VS Code Remote-SSH window opens on it. Keychain keys stay in ShellCat.</li>
+            <li>With the extension, that window gets a <b>ShellCat</b> button in the status bar that opens a terminal on the same server in ShellCat.</li>
+          </ul>
+          <p class="vscode-dl"><a class="btn primary" href="https://github.com/Rudro085/suite-site/releases/latest/download/ShellCat-Suite-vscode.vsix">Download the extension<span class="sub">.vsix · 1.0.0</span></a></p>
+        </div>
+        <div>
+          <h3>Right-click → ShellCat Suite</h3>
+          <ul>
+            <li><b>NoteCat</b>: send the selection as a code block, or a file as a new page.</li>
+            <li><b>GroundHog</b>: open SQL in a new query tab (not run).</li>
+            <li><b>GoldenApi</b>: open a cURL command as a request.</li>
+            <li><b>ShellCat</b>: paste a command into the active terminal (not run).</li>
+            <li><b>Kite</b>: open a <code>.kite</code> board.</li>
+          </ul>
+          <p>Install: Extensions → <code>…</code> → <b>Install from VSIX…</b>, or <code>code --install-extension ShellCat-Suite-vscode.vsix</code>. Needs the <b>Remote - SSH</b> extension for servers.</p>
+        </div>
       </div>
     </div>
   </section>

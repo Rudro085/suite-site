@@ -126,3 +126,12 @@ dialog.zoom img { max-width: 96vw; max-height: 94vh; width: auto; border-radius:
   .top nav a:not(.keep) { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+/* VS Code extension */
+.vscode-head { display: flex; gap: 16px; align-items: center; margin-bottom: 18px; }
+.vscode-head img { border-radius: 12px; flex: none; }
+.vscode-head h2 { margin: 0 0 4px; }
+.vscode-head p { margin: 0; color: var(--muted); }
+.vscode .cols li { margin-bottom: 6px; }
+.vscode-dl { margin: 16px 0 0; }
+.vscode-dl .btn { flex-direction: column; align-items: flex-start; gap: 2px; }
