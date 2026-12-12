@@ -19,8 +19,8 @@ Each button links to `https://github.com/<repo>/releases/latest/download/<file>`
    `release/` with exactly these names: `Kite-amd64-installer.exe`, `NoteCat-amd64-installer.exe`,
    `GoldenApi-amd64-installer.exe`, `GroundHog-amd64-installer.exe` (plus `SHA256SUMS`).
 2. ShellCat keeps its own release in `Rudro085/shellcat-site` (the in-app updater reads it):
-   `release/shellcat/` holds the 1.6.1 installer.
-3. The page is Windows-only for now: every `linux:` is `null`, which shows "Linux package
+   `release/shellcat2/` holds the 2.0.0 installer, .deb and SHA256SUMS.
+3. Only ShellCat has a Linux package so far; the other apps have `linux: null`, which shows "Linux package
    coming". When you build the .deb packages, put their exact file names there (and update the
    Linux text in the hero note and the Install section). Update `version:` with each release.
 

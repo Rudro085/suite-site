@@ -39,7 +39,7 @@
         <a href="#goldenapi" style="--a:var(--goldenapi)"><img src="assets/icons/goldenapi.svg" alt=""><b>GoldenApi</b><small>API client</small></a>
         <a href="#groundhog" style="--a:var(--groundhog)"><img src="assets/icons/groundhog.svg" alt=""><b>GroundHog</b><small>Database client</small></a>
       </div>
-      <p class="note">For Windows 10 and 11 · Linux packages coming soon · your data stays on your computer</p>
+      <p class="note">For Windows 10 and 11 · ShellCat also for Linux · your data stays on your computer</p>
     </div>
   </section>
 
@@ -49,7 +49,7 @@
       <div class="app-head">
         <div>
           <div class="app-title"><img src="assets/icons/shellcat.svg" alt=""><div><h2>ShellCat</h2><p>SSH WORKSPACE</p></div></div>
-          <p class="pitch">Terminals, files, monitoring, Git, tunnels and Teleport in one window. Connections and secrets live in an encrypted vault on your computer.</p>
+          <p class="pitch">Terminals, files, monitoring, Git, tunnels and Teleport in one window, and any server opens in VS Code with one click. Connections and secrets live in an encrypted vault on your computer.</p>
         </div>
         <div class="downloads" data-app="shellcat"></div>
       </div>
@@ -208,8 +208,8 @@
         <div>
           <h3>Linux</h3>
           <ul>
-            <li>Packages for Debian, Ubuntu and their derivatives are coming in a later release.</li>
-            <li>They will install with <code>sudo apt install ./file.deb</code>; the download buttons appear here when they are ready.</li>
+            <li>ShellCat has a package for Debian, Ubuntu and their derivatives; the other apps' packages are coming in a later release.</li>
+            <li>They will install with <code>sudo apt install ./file.deb</code>; their download buttons appear here when they are ready.</li>
           </ul>
         </div>
       </div>
@@ -234,11 +234,11 @@
   // ---------------------------------------------------------------------------
   const SUITE_REPO = 'Rudro085/suite-site';
   const APPS = {
-    shellcat:  { name: 'ShellCat',  version: '1.6.1', repo: 'Rudro085/shellcat-site', windows: 'ShellCat-go-amd64-installer.exe', linux: null },
-    kite:      { name: 'Kite',      version: '0.1.0', repo: SUITE_REPO, windows: 'Kite-amd64-installer.exe',      linux: null },
+    shellcat:  { name: 'ShellCat',  version: '2.0.0', repo: 'Rudro085/shellcat-site', windows: 'ShellCat-go-amd64-installer.exe', linux: 'shellcat_2.0.0_amd64.deb' },
+    kite:      { name: 'Kite',      version: '1.0.0', repo: SUITE_REPO, windows: 'Kite-amd64-installer.exe',      linux: null },
     notecat:   { name: 'NoteCat',   version: '1.0.0', repo: SUITE_REPO, windows: 'NoteCat-amd64-installer.exe',   linux: null },
     goldenapi: { name: 'GoldenApi', version: '1.0.0', repo: SUITE_REPO, windows: 'GoldenApi-amd64-installer.exe', linux: null },
-    groundhog: { name: 'GroundHog', version: '0.2.0', repo: SUITE_REPO, windows: 'GroundHog-amd64-installer.exe', linux: null },
+    groundhog: { name: 'GroundHog', version: '1.0.0', repo: SUITE_REPO, windows: 'GroundHog-amd64-installer.exe', linux: null },
   };
 
   const ICON = {
